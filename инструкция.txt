@@ -1,0 +1,24 @@
+sudo ln -s /home/leon/moe/www/O7 /var/www/html/O7
+sudo chmod -R o+r /home/leon/moe/www/O7
+
+------------------
+Создай симлинк в Apache-каталоге
+sudo ln -s /home/USER/moe/www/O7 /var/www/html/
+
+Проверь:
+
+ls -l /var/www/html
+
+Должно быть:
+
+o5 -> /home/USER/moe/www/o5
+
+
+Сделай минимально необходимое:
+
+chmod o+x /home/USER
+chmod o+x /home/USER/moe
+chmod o+x /home/USER/moe/www
+chmod -R o+r /home/USER/moe/www/o5
+
+Без этого будет 403 Forbidden, даже если симлинк есть.
